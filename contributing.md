@@ -184,4 +184,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*EA SPORTS FC 26 · Updated 2026-12-05 · Shared under the MIT License*
+*EA SPORTS FC 26 · Updated 2026-12-06 · Shared under the MIT License*
